@@ -13,7 +13,7 @@ name: tabernacle
 
 services:
   tabernacle:
-    image: ghcr.io/jalmena/tabernacle:0.8.0
+    image: ghcr.io/jalmena/tabernacle:0.9.0
     container_name: tabernacle
     restart: unless-stopped
 
@@ -97,8 +97,8 @@ x-casaos:
   architectures:
     - amd64
     - arm64
-  version: "0.8.0"
-  update_at: "2026-11-11"
+  version: "0.9.0"
+  update_at: "2026-12-07"
   website: https://github.com/jalmena/tabernacle
   repo: https://github.com/jalmena/tabernacle
   support: https://github.com/jalmena/tabernacle/issues
@@ -114,11 +114,11 @@ x-casaos:
     en_us: |
       A self-hosted guitar songbook. Your songs are plain .song text files in a directory you own — back them up, edit them by hand, put them in git. The database is only an index and can be deleted at any time; it rebuilds from the files.
 
-      Transpose a sheet and the tablature moves with it. Click any chord to see how it is held, with alternative shapes. Open the Chords section to draw a shape on a fretboard and be told what chord it is, or name a chord and see every way of playing it, easiest first. Print a real A4 sheet, or pick any set of songs and print them as one songbook.
+      Walk the collection by artist, by album or by genre, or search it by any word of a song. Transpose a sheet and the tablature moves with it. Click any chord to see how it is held, with alternative shapes. Open the Chords section to draw a shape on a fretboard and be told what chord it is, or name a chord and see every way of playing it, easiest first. Print a real A4 sheet, or pick any set of songs and print them as one songbook.
 
       Press Play and the sheet scrolls itself, big enough to read from a stand, so your hands can stay on the guitar. A song full of barre chords is told where to put a capo so it is not: same sound, easier shapes. Draw a shape on the fretboard and hear it, on nylon, steel or a distorted electric, and be told how hard it is to hold.
 
-      Write a song a section at a time, with every chord floating above its syllable: press above a word to put one there, drag it to move it, press it to change it. Or bring the song as you have it, with the chords on the line above the words: paste it, load it, or import a folder of them at once, and it is read into sections for you to check. Join, split and move sections from the keyboard.
+      Write a song a section at a time, with every chord floating above its syllable: press above a word to put one there, drag it to move it, press it to change it. Or bring the song as you have it, with the chords on the line above the words: paste it, load it, or import a folder of them at once, and it is read into sections for you to check. Join, split, duplicate and move sections from the keyboard.
 
       Reading needs no account. Changing anything does, once you have made one. Nineteen interface languages, note names as C-D-E or Do-Re-Mi, and a light or dark theme, all chosen per person.
 
@@ -133,4 +133,4 @@ x-casaos:
 
   release_notes:
     en_us: |
-      Chords sit above the words in the editor: press above a syllable to put one there, drag it to move it, press it to change it. The key and the tuning are chosen from a list, the artist and the genre offer what the collection has, and leaving with changes not yet saved asks first.
+      Songs can say what album they are on, and albums have a page of their own between the artists and the genres. A section can be duplicated, with a button or Alt+D, and dividing or duplicating one no longer moves the page: what is new is lit for a moment where it appears. Ctrl+Enter saves from anywhere on the editor's page.
