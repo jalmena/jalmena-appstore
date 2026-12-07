@@ -13,7 +13,7 @@ name: tabernacle
 
 services:
   tabernacle:
-    image: ghcr.io/jalmena/tabernacle:0.8.0@sha256:25292cc81e0a69d6fee2216085991444362829dae883d12f8b0bb498b4dabf58
+    image: ghcr.io/jalmena/tabernacle:0.9.0@sha256:e75bc9761db60b272cfefac69f8e0c788556c357e0f210c6800f9948333eb99b
     container_name: tabernacle
     restart: unless-stopped
 
@@ -58,6 +58,6 @@ x-casaos:
   port_map: "8440"
   scheme: http
   icon: https://cdn.jsdelivr.net/gh/jalmena/jalmena-appstore@gh-pages/apps/io.github.jalmena.tabernacle/assets/icon.svg
-  version: "0.8.0"
+  version: "0.9.0"
   title:
     en_US: Tabernacle

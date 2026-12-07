@@ -1,2 +1,2 @@
 ghcr.io/jalmena/nevus:1.7.1 sha256:8970e6afbacbc653bf2b4d9889f02caadbe063ab38b98ddbf2c37197cf596322
-ghcr.io/jalmena/tabernacle:0.8.0 sha256:d4d905ff13a676ea22f04c76ef9390ae27867bb98843b7c7179cc9a81b3a22fc
+ghcr.io/jalmena/tabernacle:0.9.0 sha256:b45e28fe5d81b894f3a69b782e85f347ef6185a4ca67de2123f71c5c9ab9b6a8
